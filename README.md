@@ -31,5 +31,7 @@ python manage.py runserver
 7. Na aba **Ports**, encaminhe a porta **8000** e clique em **Open in Browser**.
 
 8. Acesse o formulário e realize os testes.
+Uma nova aba será aberta. Por padrão, ela tentará acessar a página inicial.
+Adicione /inserir/ ao final da URL na barra de endereços para abrir o formulário (ex.: https://github.dev/inserir/).
 
 > Observação: como o Codespace é recriado a cada sessão, pode ser necessário reinstalar as dependências antes de executar o projeto.
